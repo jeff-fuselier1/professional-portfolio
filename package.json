@@ -1,0 +1,37 @@
+{
+  "name": "professional-portfolio",
+  "version": "1.0.0",
+  "description": "Professional portfolio for Jeff Fuselier, a technical product leader focused on platforms, AI, APIs, and developer experience.",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro check && astro build",
+    "preview": "astro preview",
+    "check": "astro check"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jeff-fuselier1/professional-portfolio.git"
+  },
+  "keywords": [
+    "product-management",
+    "developer-experience",
+    "platform-strategy",
+    "artificial-intelligence",
+    "portfolio"
+  ],
+  "author": "Jeff Fuselier",
+  "private": true,
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/jeff-fuselier1/professional-portfolio/issues"
+  },
+  "homepage": "https://jeff-fuselier.com",
+  "dependencies": {
+    "@astrojs/sitemap": "^3.7.3",
+    "astro": "^7.1.1"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.9",
+    "typescript": "^6.0.3"
+  }
+}
