@@ -4,7 +4,7 @@ Source for [jeff-fuselier.com](https://jeff-fuselier.com), the professional port
 
 ## Featured project
 
-[DevUtilities](https://devutilities.net) is a privacy-first suite of browser-based developer tools for formatting, validating, converting, generating, and inspecting data.
+[Dev Tools Suite](https://devutilities.net) is a privacy-first suite of browser-based developer tools for formatting, validating, converting, generating, and inspecting data.
 
 ## Local development
 
@@ -22,7 +22,24 @@ npm run build
 npm run preview
 ```
 
-The static production site is generated in `dist/` and can be deployed to Cloudflare Pages, Netlify, Vercel, GitHub Pages, or any static web host.
+The static production site is generated in `dist/`. The contact endpoint in `functions/` is designed for Cloudflare Pages.
+
+## Contact form configuration
+
+The contact form validates every submission with Cloudflare Turnstile and sends mail through a restricted Cloudflare Email binding. The destination address is stored only as a Cloudflare secret.
+
+1. In **Cloudflare → Turnstile**, create a Managed widget for:
+   - `jeff-fuselier.com`
+   - `www.jeff-fuselier.com`
+2. In the Pages project, add:
+   - Build variable: `PUBLIC_TURNSTILE_SITE_KEY`
+   - Secret: `TURNSTILE_SECRET_KEY`
+   - Secret: `CONTACT_TO_EMAIL` (the verified destination inbox)
+   - Secret: `CONTACT_FROM_EMAIL` (for example, `portfolio@jeff-fuselier.com`)
+3. Enable **Email Routing** for `jeff-fuselier.com` and verify the destination inbox.
+4. Deploy. The `EMAIL` send binding is declared in `wrangler.jsonc`.
+
+Turnstile is verified server-side by `/api/contact`; the browser widget alone is never trusted. The endpoint also validates input lengths, checks the Turnstile action and hostname, and includes a honeypot field.
 
 ## Domain setup
 
@@ -37,10 +54,11 @@ After choosing a host:
 ## Technology
 
 - [Astro](https://astro.build)
-- Static HTML and CSS
+- Static HTML and CSS with a Cloudflare Pages contact function
+- Cloudflare Turnstile and Email Routing
 - Schema.org `Person` structured data
 - Automatic XML sitemap
 
 ## Repository
 
-This repository contains the public source for the portfolio website. It does not contain source code for DevUtilities or any other proprietary application.
+This repository contains the public source for the portfolio website. It does not contain source code for Dev Tools Suite or any other proprietary application.

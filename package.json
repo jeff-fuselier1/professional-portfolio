@@ -4,9 +4,9 @@
   "description": "Professional portfolio for Jeff Fuselier, a technical product leader focused on platforms, AI, APIs, and developer experience.",
   "scripts": {
     "dev": "astro dev",
-    "build": "astro check && astro build",
+    "build": "astro check && tsc -p functions/tsconfig.json && astro build",
     "preview": "astro preview",
-    "check": "astro check"
+    "check": "astro check && tsc -p functions/tsconfig.json"
   },
   "repository": {
     "type": "git",
@@ -32,6 +32,8 @@
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.9",
-    "typescript": "^6.0.3"
+    "@cloudflare/workers-types": "^5.20260717.1",
+    "typescript": "^6.0.3",
+    "wrangler": "^4.112.0"
   }
 }
