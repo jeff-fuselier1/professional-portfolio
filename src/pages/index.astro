@@ -36,12 +36,11 @@ const experience = [
     company: "Vertex Inc.",
     logo: "/logos/vertex.png",
     title: "Senior Manager, Product Management",
-    progression: "TPM → Manager → Senior Manager",
     dates: "2022 — Present",
     highlights: [
-      "Built the company’s first product end-of-life program, saving $2M by retiring 70% of underperforming products.",
-      "Delivered a Shopify integration eight months ahead of competition, creating the fastest-growing $1M revenue stream in company history.",
-      "Created an Integration Wizard that reduced pre-sales friction and contributed to $7M in sales over three years.",
+      "Built the company’s first product end-of-life program, delivering significant savings by retiring underperforming products.",
+      "Delivered a Shopify integration ahead of the competition, creating a fast-growing new revenue stream.",
+      "Created an Integration Wizard that reduced pre-sales friction and supported substantial enterprise sales.",
     ],
   },
   {
@@ -50,7 +49,7 @@ const experience = [
     title: "Product Owner",
     dates: "2021 — 2022",
     highlights: [
-      "Led a roadmap shift that tripled the e-commerce platform’s customer base.",
+      "Led a roadmap shift that drove substantial growth in the e-commerce platform’s customer base.",
     ],
   },
   {
@@ -59,7 +58,7 @@ const experience = [
     title: "Product Consultant",
     dates: "2019 — 2021",
     highlights: [
-      "Built payor systems that generated millions in annual recurring revenue.",
+      "Built payor systems that generated meaningful annual recurring revenue.",
     ],
   },
   {
@@ -68,7 +67,7 @@ const experience = [
     title: "Business Systems Manager",
     dates: "2013 — 2019",
     highlights: [
-      "Restructured a 24-person delivery organization and unlocked millions in additional annual revenue.",
+      "Restructured a delivery organization and unlocked significant additional annual revenue.",
     ],
   },
 ];
@@ -299,7 +298,6 @@ const personSchema = {
                   <div class="role">
                     <div class="role-heading">
                       <h4>{company.title}</h4>
-                      {company.progression && <p class="progression">{company.progression}</p>}
                       <p>{company.dates}</p>
                     </div>
                     <ul>
