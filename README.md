@@ -22,24 +22,17 @@ npm run build
 npm run preview
 ```
 
-The static production site is generated in `dist/`. The contact endpoint in `functions/` is designed for Cloudflare Pages.
+The static production site is generated in `dist/`.
 
-## Contact form configuration
+## Cloudflare Pages
 
-The contact form validates every submission with Cloudflare Turnstile and sends mail through a restricted Cloudflare Email binding. The destination address is stored only as a Cloudflare secret.
+Connect this repository to a Cloudflare Pages project with:
 
-1. In **Cloudflare → Turnstile**, create a Managed widget for:
-   - `jeff-fuselier.com`
-   - `www.jeff-fuselier.com`
-2. In the Pages project, add:
-   - Build variable: `PUBLIC_TURNSTILE_SITE_KEY`
-   - Secret: `TURNSTILE_SECRET_KEY`
-   - Secret: `CONTACT_TO_EMAIL` (the verified destination inbox)
-   - Secret: `CONTACT_FROM_EMAIL` (for example, `portfolio@jeff-fuselier.com`)
-3. Enable **Email Routing** for `jeff-fuselier.com` and verify the destination inbox.
-4. Deploy. The `EMAIL` send binding is declared in `wrangler.jsonc`.
+- Build command: `npm run build`
+- Build output directory: `dist`
+- Production branch: `main`
 
-Turnstile is verified server-side by `/api/contact`; the browser widget alone is never trusted. The endpoint also validates input lengths, checks the Turnstile action and hostname, and includes a honeypot field.
+No Wrangler configuration, Worker, bindings, or environment variables are required.
 
 ## Domain setup
 
@@ -54,8 +47,7 @@ After choosing a host:
 ## Technology
 
 - [Astro](https://astro.build)
-- Static HTML and CSS with a Cloudflare Pages contact function
-- Cloudflare Turnstile and Email Routing
+- Static HTML and CSS
 - Schema.org `Person` structured data
 - Automatic XML sitemap
 
