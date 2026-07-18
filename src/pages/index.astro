@@ -38,10 +38,12 @@ const experience = [
     title: "Senior Manager, Product Management",
     dates: "2022 — Present",
     highlights: [
+      "Manages two Product Managers and has coached seven PMs, with experience hiring, promoting, performance-managing, and reorganizing teams.",
+      "Accountable across 18 products and APIs while coordinating five engineering organizations across company products, the data platform, and partner-system platforms.",
       "Leads enterprise AI and platform strategy, including the zero-to-one development of agentic product experiences and company-wide API governance.",
-      "Directs modernization across integration, reporting, and commerce ecosystems, translating executive priorities into multi-team roadmaps and execution.",
+      "Modernizes reporting across the company by moving product-specific experiences toward a scalable platform model.",
       "Established the company’s first strategic end-of-life program, simplifying the portfolio while reducing cost, technical debt, and customer migration risk.",
-      "Delivered new integration products that accelerated market entry, improved developer experience, and created meaningful revenue growth.",
+      "Creates and presents executive business cases, influencing investment across Salesforce, Workday, e-commerce, data, and marketplace ecosystems.",
     ],
   },
   {
@@ -186,7 +188,7 @@ const personSchema = {
         <div class="hero-glow" aria-hidden="true"></div>
         <div class="shell hero-grid">
           <div class="hero-copy">
-            <p class="eyebrow"><span></span> Senior Manager · Product Management</p>
+            <p class="eyebrow"><span></span> Senior product leader · Enterprise AI & platforms</p>
             <h1>I build platforms, portfolios, and teams for what comes next.</h1>
             <p class="hero-lede">
               I lead enterprise AI strategy, platform modernization, API ecosystems,
@@ -290,7 +292,7 @@ const personSchema = {
             </div>
             <p>
               Progressive leadership across enterprise AI, tax technology, healthcare,
-              commerce, benefits, and platform ecosystems.
+              e-commerce, benefits, and platform ecosystems.
             </p>
           </div>
 
@@ -330,6 +332,102 @@ const personSchema = {
         </div>
       </section>
 
+      <section class="section leadership" id="leadership">
+        <div class="shell">
+          <div class="section-heading">
+            <div>
+              <p class="section-label">Leadership impact</p>
+              <h2>Strategy that moves through the organization</h2>
+            </div>
+            <p>
+              I lead at the intersection of product direction, technical depth, and
+              organizational execution.
+            </p>
+          </div>
+
+          <div class="scope-grid" aria-label="Leadership scope">
+            <div>
+              <strong>18</strong>
+              <span>products and APIs within current accountability</span>
+            </div>
+            <div>
+              <strong>5</strong>
+              <span>engineering organizations coordinated across company and partner platforms</span>
+            </div>
+            <div>
+              <strong>7 PMs</strong>
+              <span>coached and mentored across product strategy and execution</span>
+            </div>
+            <div>
+              <strong>9 ecosystems</strong>
+              <span>spanning enterprise SaaS, e-commerce, data, and marketplaces</span>
+            </div>
+          </div>
+
+          <div class="case-study-grid">
+            <article class="case-study">
+              <div class="case-study-number" aria-hidden="true">01</div>
+              <p class="case-study-label">Zero-to-one enterprise AI</p>
+              <h3>Creating the path from emerging technology to a scalable product</h3>
+              <dl>
+                <div>
+                  <dt>Challenge</dt>
+                  <dd>
+                    Turn an emerging agentic AI opportunity into a coherent product
+                    strategy with a viable enterprise launch path.
+                  </dd>
+                </div>
+                <div>
+                  <dt>Leadership</dt>
+                  <dd>
+                    Defined the product roadmap, workflow experience, and telemetry
+                    approach while aligning engineering, legal, business development,
+                    and executive stakeholders around commercialization and governance.
+                  </dd>
+                </div>
+                <div>
+                  <dt>Impact</dt>
+                  <dd>
+                    Established the strategic and operating foundation for the
+                    organization’s first agent-driven product experiences.
+                  </dd>
+                </div>
+              </dl>
+            </article>
+
+            <article class="case-study">
+              <div class="case-study-number" aria-hidden="true">02</div>
+              <p class="case-study-label">Portfolio transformation</p>
+              <h3>Modernizing a complex portfolio without leaving customers behind</h3>
+              <dl>
+                <div>
+                  <dt>Challenge</dt>
+                  <dd>
+                    Reduce the cost and complexity of a legacy product portfolio while
+                    protecting customer outcomes and future platform investment.
+                  </dd>
+                </div>
+                <div>
+                  <dt>Leadership</dt>
+                  <dd>
+                    Created the company’s first strategic end-of-life program and
+                    coordinated product, engineering, GTM, support, and leadership
+                    around prioritization, migration guidance, and execution.
+                  </dd>
+                </div>
+                <div>
+                  <dt>Impact</dt>
+                  <dd>
+                    Simplified the portfolio, reduced technical debt and operating
+                    cost, and created capacity for higher-value platform work.
+                  </dd>
+                </div>
+              </dl>
+            </article>
+          </div>
+        </div>
+      </section>
+
       <section class="section projects" id="projects">
         <div class="shell">
           <p class="section-label">Selected project</p>
@@ -342,17 +440,24 @@ const personSchema = {
               </div>
               <h2>Dev Tools Suite</h2>
               <p class="project-lede">
-                A privacy-first suite of browser-based developer tools for formatting,
-                validating, converting, generating, and inspecting data.
+                A connected, privacy-first workspace where developers can move through
+                related tasks without leaving their workflow behind.
               </p>
               <p>
-                Dev Tools Suite brings everyday engineering workflows—from JSON
-                formatting and OpenAPI validation to cryptography, network inspection,
-                and AI tooling—into one focused workspace.
+                Rather than building a tool drawer that people visit for one utility
+                and immediately leave, Dev Tools Suite tests a different product
+                thesis: related developer tasks can become one continuous experience
+                that preserves context and encourages deeper, repeat use.
               </p>
               <div class="project-decisions">
                 <h3>Product decisions behind it</h3>
                 <ul>
+                  <li>
+                    <strong>Connected workflow over isolated utilities.</strong> The
+                    core differentiation is helping developers move from formatting to
+                    validation, conversion, inspection, and generation without
+                    repeatedly changing products or rebuilding context.
+                  </li>
                   <li>
                     <strong>Privacy-first by design.</strong> Developers paste API
                     responses, tokens, and config into online tools every day—often
@@ -367,10 +472,11 @@ const personSchema = {
                     filesystem and shell access, which shaped which tools made the cut.
                   </li>
                   <li>
-                    <strong>Breadth with a focused workspace.</strong> Rather than one
-                    deep tool, the bet is that developers value switching between
-                    related tasks—format, validate, convert, inspect—without losing
-                    context or re-pasting data.
+                    <strong>Agentic coding as a product experiment.</strong> The
+                    product was also created to learn where agentic coding accelerates
+                    discovery and delivery, where human product judgment remains
+                    essential, and whether the approach can produce a coherent,
+                    maintainable user experience rather than disconnected features.
                   </li>
                 </ul>
               </div>
