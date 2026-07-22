@@ -34,16 +34,6 @@ Connect this repository to a Cloudflare Pages project with:
 
 No Wrangler configuration, Worker, bindings, or environment variables are required.
 
-## Domain setup
-
-After choosing a host:
-
-1. Add `jeff-fuselier.com` as the production custom domain.
-2. Replace the current LinkedIn redirect with the DNS records supplied by the host.
-3. Add `www.jeff-fuselier.com` and redirect it to the apex domain.
-4. Confirm HTTPS is active.
-5. Submit `https://jeff-fuselier.com/sitemap-index.xml` to Google Search Console.
-
 ## Technology
 
 - [Astro](https://astro.build)
