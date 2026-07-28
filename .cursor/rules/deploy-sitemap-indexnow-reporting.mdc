@@ -1,0 +1,27 @@
+---
+description: Report only net sitemap and IndexNow URL changes after deploy
+alwaysApply: true
+---
+
+# Deploy reporting: sitemap & IndexNow
+
+When summarizing a deploy (or sitemap / IndexNow submit), report **net URL changes only**. Do not claim the entire `sitemap.xml` (or sitemap index) "changed" just because the file was regenerated.
+
+## Sitemap
+
+- Diff against the previously live sitemap (or last known URL set).
+- Report only: **added**, **removed**, and (if relevant) **lastmod-updated** URLs.
+- Counts are fine (`+3 / -1 / ~2 lastmod`); do not dump the full URL list unless asked or the set is tiny.
+- ❌ "sitemap.xml changed" / "full sitemap regenerated"
+- ✅ "Sitemap: +2 URLs (`/about`, `/contact`); −0; 1 lastmod bump (`/`)"
+
+## IndexNow
+
+- Report only URLs **actually submitted** this deploy (new or meaningfully updated).
+- Do not imply every sitemap URL was pinged if only a subset was sent.
+- ❌ "IndexNow notified for the whole site"
+- ✅ "IndexNow: submitted 2 URLs (`/about`, `/contact`)"
+
+## If nothing changed
+
+Say so briefly: "Sitemap: no URL net changes. IndexNow: nothing to submit."

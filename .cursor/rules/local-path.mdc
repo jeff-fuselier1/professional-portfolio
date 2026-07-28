@@ -1,0 +1,16 @@
+---
+description: Correct local filesystem path for this portfolio repo
+alwaysApply: true
+---
+
+# Local project path
+
+The local clone lives at:
+
+`C:\Users\jefff\Projects\Professional Portfolio`
+
+Notes:
+
+- Use this exact path (spaces, title case). Do **not** use `C:\Users\jefff\Projects\professional-portfolio`.
+- The npm package name and GitHub repo slug remain `professional-portfolio`; only the local folder name differs.
+- Prefer this path for shell `working_directory`, git commands, and `move_agent_to_root`.
